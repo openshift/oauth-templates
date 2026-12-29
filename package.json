@@ -15,7 +15,7 @@
     "11ty.ts": "^0.0.7",
     "@11ty/eleventy": "^3.1.6",
     "@patternfly/patternfly": "^6.6.1",
-    "html-minifier-next": "^8.4.2",
+    "html-minifier-next": "^9.1.4",
     "posthtml": "^0.16.7",
     "purgecss": "^8.0.0"
   },

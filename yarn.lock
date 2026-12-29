@@ -442,10 +442,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:^15.0.0":
-  version: 15.0.0
-  resolution: "commander@npm:15.0.0"
-  checksum: 10c0/539229c171914ea1ccd45ee5f10d924289a12a684ea3a7a44147abe54003c35ed6de9ae4ad198d88c29fdf403dca0428451a388234e6dc01b6faa978fb207206
+"commander@npm:^15.1.0":
+  version: 15.1.0
+  resolution: "commander@npm:15.1.0"
+  checksum: 10c0/dd1013291d3e8779c726313616fa23174abc962182d0894ac73017c55d8b1ffe4a72401d91a1173974050536576896dc5279db07d37f929dbad469a16a12c54e
   languageName: node
   linkType: hard
 
@@ -681,10 +681,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"entities@npm:^8.1.0":
-  version: 8.1.0
-  resolution: "entities@npm:8.1.0"
-  checksum: 10c0/da0bf22912c19d2a4707783e1b905d3f6a977e93e0655a8d2c526455eb3996f668f9f2e4c2a07af8d6927d232c41b6e929a7044df0236c7bf6e9c38e070e3719
+"entities@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "entities@npm:9.0.0"
+  checksum: 10c0/ef713ce6256d2d878390376f0c42e6ccfeee9032c57c48bd224b9a48f8eb44d4403ad4321d1aeebe973fb08eac8ab324abeebc04a92748c0bac9261968e6d395
   languageName: node
   linkType: hard
 
@@ -888,15 +888,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"html-minifier-next@npm:^8.4.2":
-  version: 8.4.2
-  resolution: "html-minifier-next@npm:8.4.2"
+"html-minifier-next@npm:^9.1.4":
+  version: 9.1.4
+  resolution: "html-minifier-next@npm:9.1.4"
   dependencies:
-    commander: "npm:^15.0.0"
-    entities: "npm:^8.1.0"
+    commander: "npm:^15.1.0"
+    entities: "npm:^9.0.0"
     lightningcss: "npm:^1.33.0"
     svgo: "npm:^4.1.0"
-    terser: "npm:^5.51.2"
+    terser: "npm:^5.51.4"
   peerDependencies:
     "@swc/core": ^1.15.7
   peerDependenciesMeta:
@@ -905,7 +905,7 @@ __metadata:
   bin:
     hmn: cli.js
     html-minifier-next: cli.js
-  checksum: 10c0/40f228ce9579aa01190b50adca70efd4b927105f1de4ec4557342ababa9af4b9d96453e3f531e5ba49d1fb4b4ad894f22ab4d6800773ad70a5d050de2c8c61e4
+  checksum: 10c0/a9c2aa8af09647b4939ef5661375de0475881c48dd7ef614c74ff3d28ba1126611b770aa3b106dc0cc43f9586d90cdae64889ced654578c93f4e5c6989df4a52
   languageName: node
   linkType: hard
 
@@ -1462,7 +1462,7 @@ __metadata:
     11ty.ts: "npm:^0.0.7"
     "@11ty/eleventy": "npm:^3.1.6"
     "@patternfly/patternfly": "npm:^6.6.1"
-    html-minifier-next: "npm:^8.4.2"
+    html-minifier-next: "npm:^9.1.4"
     posthtml: "npm:^0.16.7"
     purgecss: "npm:^8.0.0"
   languageName: unknown
@@ -1810,7 +1810,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"terser@npm:^5.51.2":
+"terser@npm:^5.51.4":
   version: 5.51.4
   resolution: "terser@npm:5.51.4"
   dependencies:
